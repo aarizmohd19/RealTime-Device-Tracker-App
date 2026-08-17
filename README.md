@@ -15,8 +15,10 @@ A real-time device tracking web application that displays the live location of c
 ~Frontend:
 -HTML5
 -CSS3
+-Tailwind css
 -JavaScript
 -Leaflet.js (Interactive Maps)
+
 
 ~Backend:
 -Node.js
